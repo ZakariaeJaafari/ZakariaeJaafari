@@ -1,0 +1,54 @@
+# Zakariae Jaafari
+
+**Software engineer working across Java/Spring Boot backends, Angular front ends, and Mendix low-code delivery.**
+
+Most of my work sits on the backend: decomposing a business domain into services, deciding what talks synchronously and what belongs on a message broker, and keeping the result operable — configuration, health, metrics, traces. I build the front ends for those systems too, and I deliver enterprise applications on Mendix.
+
+---
+
+## What I work with
+
+| | |
+|---|---|
+| **Languages** | Java 21, TypeScript, JavaScript, Python, SQL |
+| **Backend** | Spring Boot 3, Spring Cloud (Gateway, Eureka, Config), Spring Security, Spring Data JPA, Hibernate |
+| **Messaging & data** | Apache Kafka, PostgreSQL, Redis, Flyway, MinIO |
+| **Front end** | Angular, Nx, NgRx Signal Store, RxJS, React, Angular Material, TailwindCSS |
+| **Low-code** | Mendix — application delivery and custom pluggable widgets in React/TypeScript |
+| **Platform** | Docker, Docker Compose, GitHub Actions, GitLab CI, Maven, Nx |
+| **Observability** | Prometheus, Grafana, Loki, Zipkin, Spring Boot Actuator |
+| **Practices** | REST API design, OpenAPI, event-driven architecture, JWT/RBAC, Agile/Scrum, Git |
+
+---
+
+## Selected projects
+
+### [ChantiePro](https://github.com/ZakariaeJaafari/chantiepro)
+
+An event-driven construction management platform: **sixteen Spring Boot 3.3 services on Java 21** — thirteen business services behind a Spring Cloud Gateway, with a Eureka registry and a config server — plus six shared libraries carrying cross-cutting concerns.
+
+Each service owns a private PostgreSQL schema and never reads another's tables. State changes that other parts of the system must react to are published as Kafka domain events, which is what keeps the audit and notification services fully decoupled from the services they observe. Angular 18 in an Nx monorepo on top, and Prometheus, Grafana, Loki and Zipkin underneath.
+
+`Java 21` · `Spring Boot` · `Spring Cloud` · `Kafka` · `PostgreSQL` · `Redis` · `Angular` · `Docker`
+
+### [NYC Taxi Ingestion Pipeline](https://github.com/ZakariaeJaafari/nyc-taxi-ingestion-pipeline)
+
+A containerised ingestion job that streams multi-million-row taxi trip files into PostgreSQL in fixed-size chunks, so peak memory stays flat regardless of file size. Explicit dtype handling keeps schemas stable across chunks, and the image builds from a committed uv lockfile for reproducibility.
+
+`Python` · `pandas` · `SQLAlchemy` · `PostgreSQL` · `Docker Compose`
+
+### [Face Detection React App](https://github.com/ZakariaeJaafari/face-detection-react)
+
+A small single-page app that detects a face in any image URL and overlays a bounding box, translating the API's normalised coordinates into CSS pixel offsets against the rendered element.
+
+`React` · `JavaScript` · `REST API`
+
+---
+
+## Currently
+
+Deepening test coverage and moving ChantiePro's hand-rolled JWT authentication onto Keycloak, then adding Resilience4j circuit breakers and a transactional outbox for event publication.
+
+## Contact
+
+Open to Software Engineer and Full-Stack Engineer roles. Reach me through [GitHub](https://github.com/ZakariaeJaafari).
