@@ -2,6 +2,8 @@
 
 **Software engineer working across Java/Spring Boot backends, Angular front ends, and Mendix low-code delivery.**
 
+Portfolio: [zakariaejaafari.github.io](https://zakariaejaafari.github.io/) · [LinkedIn](https://www.linkedin.com/in/jaafarizakariae/) · Rabat, Morocco — open worldwide
+
 Most of my work sits on the backend: decomposing a business domain into services, deciding what talks synchronously and what belongs on a message broker, and keeping the result operable — configuration, health, metrics, traces. I build the front ends for those systems too, and I deliver enterprise applications on Mendix.
 
 ---
@@ -14,7 +16,7 @@ Most of my work sits on the backend: decomposing a business domain into services
 | **Backend** | Spring Boot 3, Spring Cloud (Gateway, Eureka, Config), Spring Security, Spring Data JPA, Hibernate |
 | **Messaging & data** | Apache Kafka, PostgreSQL, Redis, Flyway, MinIO |
 | **Front end** | Angular, Nx, NgRx Signal Store, RxJS, React, Angular Material, TailwindCSS |
-| **Low-code** | Mendix — application delivery and custom pluggable widgets in React/TypeScript |
+| **Low-code** | Mendix — enterprise applications, custom widgets, Java and JavaScript actions |
 | **Platform** | Docker, Docker Compose, GitHub Actions, GitLab CI, Maven, Nx |
 | **Observability** | Prometheus, Grafana, Loki, Zipkin, Spring Boot Actuator |
 | **Practices** | REST API design, OpenAPI, event-driven architecture, JWT/RBAC, Agile/Scrum, Git |
@@ -47,4 +49,6 @@ A small single-page app that detects a face in any image URL and overlays a boun
 
 ## Contact
 
-Open to Software Engineer and Full-Stack Engineer roles. Reach me through [GitHub](https://github.com/ZakariaeJaafari).
+Open to Software Engineer and Full-Stack Engineer roles.
+
+[Portfolio](https://zakariaejaafari.github.io/) · [LinkedIn](https://www.linkedin.com/in/jaafarizakariae/) · [GitHub](https://github.com/ZakariaeJaafari) · [zjaafari@insea.ac.ma](mailto:zjaafari@insea.ac.ma)
