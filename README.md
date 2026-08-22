@@ -45,10 +45,6 @@ A small single-page app that detects a face in any image URL and overlays a boun
 
 ---
 
-## Currently
-
-Deepening test coverage and moving ChantiePro's hand-rolled JWT authentication onto Keycloak, then adding Resilience4j circuit breakers and a transactional outbox for event publication.
-
 ## Contact
 
 Open to Software Engineer and Full-Stack Engineer roles. Reach me through [GitHub](https://github.com/ZakariaeJaafari).
