@@ -4,7 +4,7 @@
 
 Portfolio: [zakariaejaafari.github.io](https://zakariaejaafari.github.io/en/) · [Français](https://zakariaejaafari.github.io/fr/) · [العربية](https://zakariaejaafari.github.io/ar/) · [LinkedIn](https://www.linkedin.com/in/jaafarizakariae/) · Rabat, Morocco — open worldwide
 
-I build Java and Spring Boot backends, the Angular and React interfaces that sit on them, and data pipelines. Mendix is one of the tools I use when a brief calls for it.
+I build Java 21 and Spring Boot backends, the Angular and React interfaces that sit on them, and data pipelines — currently as a freelance engineer at Agence de Développement du Digital (ADD), Morocco's national digital development agency. Mendix is one of the tools I use when a brief calls for it.
 
 ---
 
