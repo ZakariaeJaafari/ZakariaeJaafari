@@ -1,10 +1,10 @@
 # Zakariae Jaafari
 
-**Full-Stack Software Engineer — Java, Spring Boot, Angular, React.**
+**Software Engineer · Data Engineering & AI — Java, Spring Boot, Kafka, Python.**
 
-Portfolio: [zakariaejaafari.github.io](https://zakariaejaafari.github.io/en/) · [Français](https://zakariaejaafari.github.io/fr/) · [العربية](https://zakariaejaafari.github.io/ar/) · [LinkedIn](https://www.linkedin.com/in/jaafarizakariae/) · Rabat, Morocco — open worldwide
+Portfolio: [zakariaejaafari.github.io](https://zakariaejaafari.github.io/en/) · [Français](https://zakariaejaafari.github.io/fr/) · [العربية](https://zakariaejaafari.github.io/ar/) · [LinkedIn](https://www.linkedin.com/in/jaafarizakariae/) · Rabat, Morocco — open to French-speaking Europe
 
-I build Java 21 and Spring Boot backends, the Angular and React interfaces that sit on them, and data pipelines — currently as a freelance engineer at Agence de Développement du Digital (ADD), Morocco's national digital development agency. Mendix is one of the tools I use when a brief calls for it.
+I build Java 21 and Spring Boot systems — and I am building toward data engineering and applied AI on that base. Currently a freelance engineer at Agence de Développement du Digital (ADD), Morocco's national digital development agency. Mendix is one of the tools I use when a brief calls for it.
 
 ---
 
@@ -49,6 +49,6 @@ A small single-page app that detects a face in any image URL and overlays a boun
 
 ## Contact
 
-Open to Software Engineer and Full-Stack Engineer roles.
+Open to Software Engineer and Full-Stack roles, including data-platform and AI-adjacent teams.
 
 [Portfolio](https://zakariaejaafari.github.io/en/) · [LinkedIn](https://www.linkedin.com/in/jaafarizakariae/) · [GitHub](https://github.com/ZakariaeJaafari) · [zakariae.jaafari98@gmail.com](mailto:zakariae.jaafari98@gmail.com)
