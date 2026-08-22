@@ -1,10 +1,10 @@
 # Zakariae Jaafari
 
-**Software engineer working across Java/Spring Boot backends, Angular front ends, and Mendix low-code delivery.**
+**Full-Stack Software Engineer — Java, Spring Boot, Angular, React.**
 
-Portfolio: [zakariaejaafari.github.io](https://zakariaejaafari.github.io/) · [LinkedIn](https://www.linkedin.com/in/jaafarizakariae/) · Rabat, Morocco — open worldwide
+Portfolio: [zakariaejaafari.github.io](https://zakariaejaafari.github.io/en/) · [Français](https://zakariaejaafari.github.io/fr/) · [العربية](https://zakariaejaafari.github.io/ar/) · [LinkedIn](https://www.linkedin.com/in/jaafarizakariae/) · Rabat, Morocco — open worldwide
 
-Most of my work sits on the backend: decomposing a business domain into services, deciding what talks synchronously and what belongs on a message broker, and keeping the result operable — configuration, health, metrics, traces. I build the front ends for those systems too, and I deliver enterprise applications on Mendix.
+I build Java and Spring Boot backends, the Angular and React interfaces that sit on them, and data pipelines. Mendix is one of the tools I use when a brief calls for it.
 
 ---
 
@@ -51,4 +51,4 @@ A small single-page app that detects a face in any image URL and overlays a boun
 
 Open to Software Engineer and Full-Stack Engineer roles.
 
-[Portfolio](https://zakariaejaafari.github.io/) · [LinkedIn](https://www.linkedin.com/in/jaafarizakariae/) · [GitHub](https://github.com/ZakariaeJaafari) · [zjaafari@insea.ac.ma](mailto:zjaafari@insea.ac.ma)
+[Portfolio](https://zakariaejaafari.github.io/en/) · [LinkedIn](https://www.linkedin.com/in/jaafarizakariae/) · [GitHub](https://github.com/ZakariaeJaafari) · [zakariae.jaafari98@gmail.com](mailto:zakariae.jaafari98@gmail.com)
