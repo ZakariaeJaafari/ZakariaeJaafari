@@ -1,10 +1,10 @@
 # Zakariae Jaafari
 
-**Software Engineer · Data Engineering & AI — Java, Spring Boot, Kafka, Python.**
+**Software Engineer / Data Engineer — Java, Spring Boot, Kafka, DuckDB, dbt, Python.**
 
 Portfolio: [zakariaejaafari.github.io](https://zakariaejaafari.github.io/en/) · [Français](https://zakariaejaafari.github.io/fr/) · [العربية](https://zakariaejaafari.github.io/ar/) · [LinkedIn](https://www.linkedin.com/in/jaafarizakariae/) · Rabat, Morocco — open to French-speaking Europe
 
-I build Java 21 and Spring Boot systems — and I am building toward data engineering and applied AI on that base. Currently a freelance engineer at Agence de Développement du Digital (ADD), Morocco's national digital development agency. Mendix is one of the tools I use when a brief calls for it.
+I build Java 21 / Spring Boot systems for public-sector and enterprise clients, and I ship data pipelines with dbt, DuckDB, Bruin, Kestra and PostgreSQL. Freelance software engineer at Agence de Développement du Digital (ADD). Mendix is a delivery tool when the brief needs it — not the centre of the work.
 
 ---
 
@@ -12,14 +12,9 @@ I build Java 21 and Spring Boot systems — and I am building toward data engine
 
 | | |
 |---|---|
-| **Languages** | Java 21, TypeScript, JavaScript, Python, SQL |
-| **Backend** | Spring Boot 3, Spring Cloud (Gateway, Eureka, Config), Spring Security, Spring Data JPA, Hibernate |
-| **Messaging & data** | Apache Kafka, PostgreSQL, Redis, Flyway, MinIO |
-| **Front end** | Angular, Nx, NgRx Signal Store, RxJS, React, Angular Material, TailwindCSS |
-| **Low-code** | Mendix — enterprise applications, custom widgets, Java and JavaScript actions |
-| **Platform** | Docker, Docker Compose, GitHub Actions, GitLab CI, Maven, Nx |
-| **Observability** | Prometheus, Grafana, Loki, Zipkin, Spring Boot Actuator |
-| **Practices** | REST API design, OpenAPI, event-driven architecture, JWT/RBAC, Agile/Scrum, Git |
+| **Software** | Java 21, Spring Boot 3, Spring Cloud, Kafka, PostgreSQL, Redis, Keycloak, Angular, React, Docker, Kubernetes, JUnit, Mockito |
+| **Data engineering** | Python, SQL, dbt, DuckDB, MotherDuck, Bruin, Kestra, Parquet, pandas, Docker Compose |
+| **Practices** | REST and event-driven design, dimensional modeling, data quality checks, CI/CD, Scrum |
 
 ---
 
@@ -27,28 +22,38 @@ I build Java 21 and Spring Boot systems — and I am building toward data engine
 
 ### [ChantiePro](https://github.com/ZakariaeJaafari/chantiepro)
 
-An event-driven construction management platform: **sixteen Spring Boot 3.3 services on Java 21** — thirteen business services behind a Spring Cloud Gateway, with a Eureka registry and a config server — plus six shared libraries carrying cross-cutting concerns.
+Event-driven construction platform: **sixteen Spring Boot 3.3 services on Java 21**, schema-per-service PostgreSQL, Kafka domain events, Angular 18 in Nx.
 
-Each service owns a private PostgreSQL schema and never reads another's tables. State changes that other parts of the system must react to are published as Kafka domain events, which is what keeps the audit and notification services fully decoupled from the services they observe. Angular 18 in an Nx monorepo on top, and Prometheus, Grafana, Loki and Zipkin underneath.
+`Java 21` · `Spring Boot` · `Kafka` · `PostgreSQL` · `Angular` · `Docker`
 
-`Java 21` · `Spring Boot` · `Spring Cloud` · `Kafka` · `PostgreSQL` · `Redis` · `Angular` · `Docker`
+### [data-analytics](https://github.com/ZakariaeJaafari/data-analytics)
+
+Analytics engineering on NYC TLC trips: dbt + DuckDB, staging → intermediate → star-schema marts. Source tables hold **109,047,518** yellow and **7,778,101** green rows.
+
+`dbt` · `DuckDB` · `SQL` · `Parquet` · `Docker Compose`
+
+### [DataPlatforme-Bruin](https://github.com/ZakariaeJaafari/DataPlatforme-Bruin)
+
+Bruin ELT on DuckDB and MotherDuck: PyArrow batch ingestion, staging dedupe, quality checks. MotherDuck `nyc_taxi`: **6,405,008** ingested rows, **312** report aggregates.
+
+`Bruin` · `DuckDB` · `MotherDuck` · `Python` · `SQL`
+
+### [Workflow-Orchestration](https://github.com/ZakariaeJaafari/Workflow-Orchestration)
+
+Kestra flow that downloads monthly TLC CSVs, `COPY` into staging, hashes a row id, and `MERGE`s into PostgreSQL. Monthly cron, concurrency limit 1.
+
+`Kestra` · `PostgreSQL` · `Docker Compose`
 
 ### [NYC Taxi Ingestion Pipeline](https://github.com/ZakariaeJaafari/nyc-taxi-ingestion-pipeline)
 
-A containerised ingestion job that streams multi-million-row taxi trip files into PostgreSQL in fixed-size chunks, so peak memory stays flat regardless of file size. Explicit dtype handling keeps schemas stable across chunks, and the image builds from a committed uv lockfile for reproducibility.
+Memory-bounded pandas load of yellow-taxi files into PostgreSQL in 100,000-row chunks.
 
-`Python` · `pandas` · `SQLAlchemy` · `PostgreSQL` · `Docker Compose`
-
-### [Face Detection React App](https://github.com/ZakariaeJaafari/face-detection-react)
-
-A small single-page app that detects a face in any image URL and overlays a bounding box, translating the API's normalised coordinates into CSS pixel offsets against the rendered element.
-
-`React` · `JavaScript` · `REST API`
+`Python` · `pandas` · `PostgreSQL` · `Docker`
 
 ---
 
 ## Contact
 
-Open to Software Engineer and Full-Stack roles, including data-platform and AI-adjacent teams.
+Open to Software Engineer and Data Engineer roles, including data-platform teams where Java, Kafka and Python transfer.
 
 [Portfolio](https://zakariaejaafari.github.io/en/) · [LinkedIn](https://www.linkedin.com/in/jaafarizakariae/) · [GitHub](https://github.com/ZakariaeJaafari) · [zakariae.jaafari98@gmail.com](mailto:zakariae.jaafari98@gmail.com)
