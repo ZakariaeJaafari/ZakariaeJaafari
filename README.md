@@ -16,7 +16,7 @@ Développement du Digital (ADD); open to opportunities in French-speaking Europe
 | | |
 |---|---|
 | **Software** | Java 21, Spring Boot 3, Spring Cloud, Kafka, PostgreSQL, Redis, Keycloak, Angular, React, Docker, Kubernetes, JUnit, Mockito |
-| **Data engineering** | Python, SQL, dbt, DuckDB, MotherDuck, Bruin, PyArrow, Kestra, Parquet, pandas |
+| **Data engineering** | Python, SQL, dbt, DuckDB, MotherDuck, Bruin, PyArrow, Kestra, Airflow, Spark, Flink, dlt, BigQuery, Terraform, GCP, Parquet, pandas |
 | **Practices** | REST and event-driven design, dimensional modeling, data-quality tests, CI/CD, Scrum |
 
 ---
